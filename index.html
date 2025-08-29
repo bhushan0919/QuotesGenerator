@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Quote Generator</h1>
+        <p class="description">Select a category and get inspired with a meaningful quote</p>
+
+        <div class="category-selector">
+            <button class="category-btn happy active" data-category="happy">
+                <i class="fas fa-smile"></i> Happy
+            </button>
+            <button class="category-btn sad" data-category="sad">
+                <i class="fas fa-sad-tear"></i> Sad
+            </button>
+            <button class="category-btn lovely" data-category="lovely">
+                <i class="fas fa-heart"></i> Lovely
+            </button>
+            <button class="category-btn motivational" data-category="motivational">
+                <i class="fas fa-fire"></i> Motivational
+            </button>
+        </div>
+
+        <div class="quote-container">
+            <p class="quote-text" id="quote-text">Click the button below to generate a quote</p>
+            <p class="quote-author" id="quote-author"></p>
+        </div>
+
+        <button id="generate-btn" class="generate-btn">
+            <i class="fas fa-quote-left"></i> Generate Quote
+        </button>
+
+        <p class="footer">Get inspired with a new quote every time</p>
+    </div>
+
+    <script src="script.js"></script>
+    <footer>
+  <p>© 2025 Password Generator | Made with ❤️ by Bhushan Gavhane</p>
+</footer>
+
+</body>
+
+</html>
